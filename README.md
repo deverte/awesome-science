@@ -316,6 +316,7 @@ Inspired by [awesome-lists](https://github.com/topics/awesome-lists).
 - [PyQtGraph](http://www.pyqtgraph.org/) - Scientific Graphics and GUI Library for Python (**Open Source**).
 - [PyVista](https://docs.pyvista.org/) - 3D plotting and mesh analysis through a streamlined interface for the Visualization Toolkit (VTK) (**Open Source**).
 - [QCustomPlot](https://www.qcustomplot.com/) - Qt C++ widget for plotting and data visualization (**Open Source**).
+- [Real-World Scale 247](https://github.com/soler-yang/real-world-scale-247) - CC0 269-item metric scale dataset (objects, dinosaurs, landmarks, planets, and 84 equal-area countries) with Fermi CLI and 1:1 3D browser viewer (**CC0**).
 - [Shiny](https://shiny.rstudio.com/) - An R package that makes it easy to build interactive web apps straight from R (**Open Source**).
 - [Vega](https://vega.github.io/vega/) - Visualization grammar (**Open Source**).
 - [VTK](https://vtk.org/) - 3D computer graphics toolkit (**Open Source**).

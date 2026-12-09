@@ -232,6 +232,7 @@ Inspired by [awesome-lists](https://github.com/topics/awesome-lists).
     - Python
         - [Astropy](https://www.astropy.org/) - Community effort to develop a common core package for Astronomy in Python (**Open Source**).
         - [Diofant](https://diofant.readthedocs.io/en/latest/) - Python library for symbolic mathematics (fork of the _SymPy_).
+        - [Epistemic Verify](https://github.com/pjrpjr/academic-sota-falsifier-viral-engine) - Zero-dependency Python suite & MCP server for exact-rational GRIM/GRIMMER statistical impossibility checks, GPU HBM roofline bounds, and symbolic Z3 scientific benchmark verification (**Open Source**).
         - [Gensim](https://radimrehurek.com/gensim/) - An open-source library for unsupervised topic modeling and natural language processing, using modern statistical machine learning (**Open Source**).
         - [JAX](https://jax.readthedocs.io/en/latest/index.html) - High performance array computing (**Open Source**).
         - [NetworkX](https://networkx.org/) - A Python package for the creation, manipulation, and study of the structure, dynamics, and functions of complex networks (**Open Source**).
